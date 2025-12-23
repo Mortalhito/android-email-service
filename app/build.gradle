@@ -1,0 +1,59 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.example.emailservice.client'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId "com.example.emailservice.client"
+        minSdk 21
+        targetSdk 34
+        versionCode 1
+        versionName "1.0"
+
+        testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+
+    buildFeatures {
+        viewBinding true
+    }
+    packagingOptions {
+        exclude 'META-INF/versions/9/OSGI-INF/MANIFEST.MF'
+    }
+}
+
+
+
+dependencies {
+    implementation libs.appcompat.v171
+    implementation libs.google.material
+    implementation libs.constraintlayout.v221
+    implementation libs.viewpager2
+
+    // Retrofit网络库
+    implementation libs.retrofit
+    implementation libs.converter.gson
+
+    // OkHttp
+    implementation libs.okhttp
+    implementation libs.logging.interceptor
+    implementation libs.google.material
+
+    testImplementation libs.junit
+    androidTestImplementation libs.junit.v130
+    androidTestImplementation libs.espresso.core.v370
+}

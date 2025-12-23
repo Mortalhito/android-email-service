@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 粉色主题 -->
+    <color name="pink_200">#FFB6C1</color>
+    <color name="pink_500">#FF4081</color>
+    <color name="pink_700">#C51162</color>
+    <color name="pink_50">#FFF0F5</color>
+    <color name="pink_100">#FFE4E9</color>
+
+    <!-- 辅助色 -->
+    <color name="teal_200">#FF80AB</color>
+    <color name="teal_700">#F50057</color>
+
+    <!-- 基础色 -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="gray_200">#EEEEEE</color>
+    <color name="gray_500">#9E9E9E</color>
+    <color name="gray_700">#616161</color>
+</resources>
